@@ -47,6 +47,10 @@ The first time, give it two or three scripts or transcripts of your own
 videos. It saves your voice to `~/.claude/youtube/voice.md` and your channel
 to `~/.claude/youtube/channel.md`, and every skill writes like you.
 
+### Cloud-only use (this fork)
+
+The skills are also copied to `.claude/skills/` and state is stored in `.claude/youtube/` inside the repo, so cloud Claude Code sessions need no local install. See `CLAUDE.md` for what works in the cloud.
+
 ### For Claude: what "install this skill" means
 
 Copy the twelve `skills/yt-*` folders into `~/.claude/skills/`. On a Mac,
